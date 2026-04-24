@@ -81,51 +81,59 @@
                 <h3>2-2 竞品分析</h3>
                 <p>国内传统方案功能单一，多仅覆盖照明控制或能耗监测等基础模块，协议封闭导致新老设备难以兼容。同时覆盖节能管控、环境自适应、AI辅助教学、多级安全权限的一体化智慧教室系统仍处于探索阶段，成熟落地案例较少。</p>
                 <p>国外高端方案技术成熟、标准化程度高，具备AI动态温控、数字孪生等前沿功能，但系统成本高昂，与本土教育场景适配性不足。</p>
-                <div class="comparison-table">
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>对比维度</th>
-                                <th>国内传统方案</th>
-                                <th>国外高端方案</th>
-                                <th>本作品</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>协议兼容性</td>
-                                <td>封闭协议，设备孤岛</td>
-                                <td>BACnet标准化，兼容性好</td>
-                                <td>Niagara多协议集成，新旧设备无缝融合</td>
-                            </tr>
-                            <tr>
-                                <td>节能策略</td>
-                                <td>基础定时开关</td>
-                                <td>AI动态温控</td>
-                                <td>30分钟无人断电+温度阈值触发+太阳能优先</td>
-                            </tr>
-                            <tr>
-                                <td>AI教学辅助</td>
-                                <td>无或仅有录播功能</td>
-                                <td>专注度分析</td>
-                                <td>语音实时提炼考点+双屏轮转+个性化习题</td>
-                            </tr>
-                            <tr>
-                                <td>成本</td>
-                                <td>较低</td>
-                                <td>高昂</td>
-                                <td>适中，适合中小院校</td>
-                            </tr>
-                            <tr>
-                                <td>安全权限</td>
-                                <td>基础密码</td>
-                                <td>完善的多级权限</td>
-                                <td>TLS/SSL加密+多角色权限管理</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
             </div>
+        </div>
+        
+        <!-- 单独放置的对比表格 -->
+        <div class="table-section">
+            <h3>2-2-1 竞品对比分析</h3>
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>对比维度</th>
+                            <th>国内传统方案</th>
+                            <th>国外高端方案</th>
+                            <th>本作品</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>协议兼容性</td>
+                            <td>封闭协议，设备孤岛</td>
+                            <td>BACnet标准化，兼容性好</td>
+                            <td>Niagara多协议集成，新旧设备无缝融合</td>
+                        </tr>
+                        <tr>
+                            <td>节能策略</td>
+                            <td>基础定时开关</td>
+                            <td>AI动态温控</td>
+                            <td>30分钟无人断电+温度阈值触发+太阳能优先</td>
+                        </tr>
+                        <tr>
+                            <td>AI教学辅助</td>
+                            <td>无或仅有录播功能</td>
+                            <td>专注度分析</td>
+                            <td>语音实时提炼考点+双屏轮转+个性化习题</td>
+                        </tr>
+                        <tr>
+                            <td>成本</td>
+                            <td>较低</td>
+                            <td>高昂</td>
+                            <td>适中，适合中小院校</td>
+                        </tr>
+                        <tr>
+                            <td>安全权限</td>
+                            <td>基础密码</td>
+                            <td>完善的多级权限</td>
+                            <td>TLS/SSL加密+多角色权限管理</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        
+        <div class="content-section">
             <div class="content-card">
                 <h3>2-3 面向用户</h3>
                 <p>本作品主要面向四类用户群体。教师可通过Web端或移动端远程操控教室设备，接收课堂重点推送。学生可查看AI生成的课堂笔记，接收个性化习题推送。管理员拥有系统配置、设备维护、权限管理等全部权限。维保人员负责设备巡检与故障处理，接收系统自动推送的报警信息。</p>
@@ -156,6 +164,8 @@
                 <h3>3-1-1 技术架构</h3>
                 <p>采用Niagara 架构+物联网终端+Web 端，以 Web 端实现用户交互，系统功能结构。本项目的核心设备采用企业提供的Niagara技术产品，包括一个TaidiumJace和一个VykonIo-22U，各设备通过RS485 总线连接，实现设备控制与数据查看。</p>
             </div>
+        </div>
+        <div class="content-section">
             <div class="content-card">
                 <h3>3-1-2 物联网端系统实现</h3>
                 <h4>①核心功能</h4>
@@ -212,6 +222,8 @@
                 <p><strong>工作流程实现</strong>：教师按下物理按键后，ESP32开始采集麦克风输入的语音数据，通过WiFi将音频流上传至云端服务器。云端调用大模型API（DeepSeek或讯飞）进行语音转文字处理，结合预设的课程PPT知识库，提炼核心考点。提炼结果返回ESP32后，实时区屏幕显示当前考点，历史区保留之前提炼的内容供学生回顾。课后，学生可一键将笔记同步至学习平台，系统根据课堂重点自动生成个性化巩固习题，一对一推送给学生。</p>
                 <p><strong>与Niagara联动实现</strong>：录音启动时，ESP32通过HTTP API通知Niagara平台，平台自动调暗灯光、关闭风扇，营造适宜的教学环境。录音结束后，平台恢复环境设置，实现教学与环境的协同。</p>
             </div>
+        </div>
+        <div class="content-section">
             <div class="content-card">
                 <h3>4-3 后端实现</h3>
                 <p><strong>数据处理实现</strong>：Niagara框架的Data Filter模块对传感器上传的数据进行清洗，剔除异常值和噪声。Control Builder模块执行预设的控制逻辑，包括照明与空调的自动调控、报警阈值判断等。Alarm Manager模块管理所有报警事件，根据事件严重程度分级处理。</p>
@@ -246,6 +258,8 @@
                 <p><strong>烟雾报警联动测试</strong>：烟雾浓度超过阈值时，蜂鸣器立即鸣响（85dB以上），LED报警灯闪烁，邮件在3秒内发送至指定邮箱，邮件内容包含教室位置、烟雾浓度值和触发时间。测试通过。</p>
                 <p><strong>AI与Niagara联动测试</strong>：按下录音按键后，灯光在1秒内调暗，风扇停止转动；录音结束后，环境在2秒内恢复原状。测试通过。</p>
             </div>
+        </div>
+        <div class="content-section">
             <div class="content-card">
                 <h3>三、AI功能测试</h3>
                 <p><strong>语音采集与上传测试</strong>：连续录音10分钟，音频数据完整上传至云端，无丢包和卡顿。网络波动情况下，本地缓存机制保证数据不丢失。</p>
