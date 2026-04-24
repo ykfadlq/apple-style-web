@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI赋能Niagara框架的绿碳智慧教室管理系统</title>
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo"></a>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#overview">作品概述</a></li>
+                <li><a href="#analysis">需求分析</a></li>
+                <li><a href="#technology">技术方案</a></li>
+                <li><a href="#implementation">方案实现</a></li>
+                <li><a href="#testing">测试报告</a></li>
+                <li><a href="#prospect">应用前景</a></li>
+                <li><a href="#about">关于我们</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">AI赋能Niagara框架的绿碳智慧教室管理系统</h1>
+            <p class="hero-subtitle">智慧校园建设的新范式，低碳节能与AI智教的完美融合</p>
+            <a href="#overview" class="btn-primary">了解更多</a>
+        </div>
+    </section>
+
+    <section id="overview" class="products">
+        <div class="section-header">
+            <h2>作品概述</h2>
+            <p>创新科技，引领智慧校园建设</p>
+        </div>
+        <div class="content-section">
+            <div class="content-card">
+                <h3>1-1 作品名称</h3>
+                <p>AI赋能Niagara框架的绿碳智慧教室管理系统</p>
+            </div>
+            <div class="content-card">
+                <h3>1-2 应用领域</h3>
+                <p>计划应用于智慧校园建设领域，涵盖各高校及中小学教室的低碳节能管理、设备智能运维和AI辅助教学等场景。</p>
+            </div>
+            <div class="content-card">
+                <h3>1-3 主要功能</h3>
+                <p>系统基于Niagara框架实现照门禁、监控等多种不同协议设备的统一接入和集中管控。通过温湿度、人在、烟雾等多种传感器实时监测环境，实现节能。系统还提供多角色权限管理与加密传输保障安全，实时监测异常并自动触发报警与响应。AI辅助模块基于ESP32采集教师语音，调用大模型实时提炼核心考点，采用双屏轮转显示机制辅助记忆，课后自动生成个性化习题并推送至学习平台，形成“课前建库-课中提炼-课后巩固”的完整学习闭环。</p>
+            </div>
+            <div class="content-card">
+                <h3>1-4 创新性说明</h3>
+                <ul>
+                    <li><strong>精准节能降碳</strong>：基于Niagara框架集成多类传感器，采用温度阈值触发、30分钟无人自动断电及太阳能优先供电策略，消除“空转能耗黑洞”，预计降低能耗25%-30%。</li>
+                    <li><strong>开放安全兼容</strong>：依托Niagara多协议兼容能力，无缝接入投影仪、门禁、监控等不同协议设备，结合多角色权限管理与TLS/SSL加密技术，保障系统与数据安全。</li>
+                    <li><strong>生态融合互动</strong>：新老系统无缝融合，支持师生通过APP接收课前环境预调节、设备故障预警、课堂重点推送等智能提醒，打通数据孤岛。</li>
+                    <li><strong>全场景应急协同</strong>：教师可远程可视化自定义场景模式，传感器实时监测火灾、非法闯入等异常，自动触发断电、报警与邮件通知，实现日常管理与突发响应一体化。</li>
+                    <li><strong>AI个性化助学</strong>：物理按键控制录音避免杂音干扰，独创双屏轮转兼顾听讲与笔记，课前建库、课中提炼考点、课后自动生成个性化习题并推送，形成完整学习闭环，并与Niagara联动优化教学环境。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="analysis" class="features">
+        <div class="section-header">
+            <h2>需求分析</h2>
+            <p>深入了解市场需求，打造符合用户期望的解决方案</p>
+        </div>
+        <div class="content-section">
+            <div class="content-card">
+                <h3>2-1 开发背景</h3>
+                <p>随着“智慧校园”建设的深入推进和国家“双碳”目标的持续驱动，传统教室正加速向智能、低碳、互联的现代化教学空间转型升级。然而当前教室管理普遍面临着设备协同不足，能源浪费严重、运维效率低下和教学辅助手段单一的问题，本项目以Niagara框架为集成中控，将低碳节能的教室环境管控与AI智教有机结合，为智慧教室建设提供新的理论范式和实践方案。</p>
+            </div>
+            <div class="content-card">
+                <h3>2-2 竞品分析</h3>
+                <p>国内传统方案功能单一，多仅覆盖照明控制或能耗监测等基础模块，协议封闭导致新老设备难以兼容。同时覆盖节能管控、环境自适应、AI辅助教学、多级安全权限的一体化智慧教室系统仍处于探索阶段，成熟落地案例较少。</p>
+                <p>国外高端方案技术成熟、标准化程度高，具备AI动态温控、数字孪生等前沿功能，但系统成本高昂，与本土教育场景适配性不足。</p>
+                <div class="comparison-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>对比维度</th>
+                                <th>国内传统方案</th>
+                                <th>国外高端方案</th>
+                                <th>本作品</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>协议兼容性</td>
+                                <td>封闭协议，设备孤岛</td>
+                                <td>BACnet标准化，兼容性好</td>
+                                <td>Niagara多协议集成，新旧设备无缝融合</td>
+                            </tr>
+                            <tr>
+                                <td>节能策略</td>
+                                <td>基础定时开关</td>
+                                <td>AI动态温控</td>
+                                <td>30分钟无人断电+温度阈值触发+太阳能优先</td>
+                            </tr>
+                            <tr>
+                                <td>AI教学辅助</td>
+                                <td>无或仅有录播功能</td>
+                                <td>专注度分析</td>
+                                <td>语音实时提炼考点+双屏轮转+个性化习题</td>
+                            </tr>
+                            <tr>
+                                <td>成本</td>
+                                <td>较低</td>
+                                <td>高昂</td>
+                                <td>适中，适合中小院校</td>
+                            </tr>
+                            <tr>
+                                <td>安全权限</td>
+                                <td>基础密码</td>
+                                <td>完善的多级权限</td>
+                                <td>TLS/SSL加密+多角色权限管理</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <div class="content-card">
+                <h3>2-3 面向用户</h3>
+                <p>本作品主要面向四类用户群体。教师可通过Web端或移动端远程操控教室设备，接收课堂重点推送。学生可查看AI生成的课堂笔记，接收个性化习题推送。管理员拥有系统配置、设备维护、权限管理等全部权限。维保人员负责设备巡检与故障处理，接收系统自动推送的报警信息。</p>
+            </div>
+            <div class="content-card">
+                <h3>2-4 主要功能</h3>
+                <ol>
+                    <li><strong>环境智能管控</strong>：基于Niagara框架，通过温湿度、人体存在、光照、CO₂等传感器实时监测教室环境，自动控制照明、空调、窗帘等设备，实现“人来灯亮、人走灯灭”、按需控温等节能策略。</li>
+                    <li><strong>多设备统一集成</strong>：依托Niagara多协议兼容能力，无缝接入投影仪、门禁、监控等新旧设备，实现跨系统集中管控与远程操控。</li>
+                    <li><strong>AI课堂辅助教学</strong>：基于ESP32采集教师语音，调用大模型实时提炼核心考点，采用双屏轮转显示机制辅助学生记忆，课后自动同步至学习平台并生成个性化习题。</li>
+                    <li><strong>安全与应急管理</strong>：构建多角色权限体系与TLS/SSL加密传输，实时监测火灾、非法闯入等异常，自动触发报警与应急响应。</li>
+                </ol>
+            </div>
+        </div>
+    </section>
+
+    <section id="technology" class="products">
+        <div class="section-header">
+            <h2>技术方案</h2>
+            <p>先进技术架构，确保系统稳定高效运行</p>
+        </div>
+        <div class="content-section">
+            <div class="content-card">
+                <h3>3-1 技术路线</h3>
+                <p>本项目的技术路线以需求分析为起点，依托Niagara 核心搭建硬件与物联网终端，开发后端与前端功能，完成系统联调优化，形成 “感知 - 网络 - 处理 - 存储 - 接口” 架构，实现教室设备智能联动、能耗精准管控与教学状态实时分析。</p>
+            </div>
+            <div class="content-card">
+                <h3>3-1-1 技术架构</h3>
+                <p>采用Niagara 架构+物联网终端+Web 端，以 Web 端实现用户交互，系统功能结构。本项目的核心设备采用企业提供的Niagara技术产品，包括一个TaidiumJace和一个VykonIo-22U，各设备通过RS485 总线连接，实现设备控制与数据查看。</p>
+            </div>
+            <div class="content-card">
+                <h3>3-1-2 物联网端系统实现</h3>
+                <h4>①核心功能</h4>
+                <p>传感器实时采集数据，实现无人节能控制、温湿度自动调控、多传感器融合报警及AI 智教终端相关功能。</p>
+                <h4>②核心硬件</h4>
+                <p>以ESP32-S3 为主控，搭配人体存在、温湿度、MQ-2 烟雾、红外火焰传感器、智能电表及太阳能供电模块和语音模块。</p>
+                <ul>
+                    <li><strong>环境监测类</strong>：温湿度传感器、CO₂传感器、光照传感器、PM2.5传感器</li>
+                    <li><strong>安防监测类</strong>：烟雾传感器（MQ-2）、甲烷传感器（MQ-4）、火焰传感器、红外人体存在传感器</li>
+                    <li><strong>能耗监测类</strong>：智能电表（通过电表转换器接入）</li>
+                    <li><strong>语音模块</strong>：采用ASRPRO智能语音识别模块，构建教室环境语音控制系统</li>
+                </ul>
+                <h4>③ Niagara系统集成</h4>
+                <p>用于实现照明、空调控制及报警联动、邮件预警功能。</p>
+            </div>
+            <div class="content-card">
+                <h3>3-1-3 后端技术架构</h3>
+                <p>后端系统基于“感知层 - 传输层 - 处理层 - 存储层 - 接口层” 的五层架构，以 Niagara 框架为核心，实现多协议接入、数据分级存储、智能控制、安全防护及AI 教学业务支撑。</p>
+                <ul>
+                    <li><strong>感知层</strong>：由电表、温湿度传感器、烟雾传感器、火焰传感器等构成，负责采集教室内的能耗、环境、安防等数据。</li>
+                    <li><strong>传输层</strong>：通过Niagara 框架的各类协议驱动（如 Modbus TCP Driver、BACnet IP Driver 等），实现感知层设备与后端系统的数据传输。</li>
+                    <li><strong>处理层</strong>：包含Niagara 的 Data Filter（数据清洗）、Control Builder（控制逻辑）、Alarm Manager（报警管理）等模块，对传输过来的数据进行处理、分析和逻辑控制。</li>
+                    <li><strong>存储层</strong>：由Jace8000 网关的本地缓存和云端的 SQL server 数据库组成，实现数据的分级存储和管理。</li>
+                    <li><strong>接口层</strong>：通过Niagara 的 Web Service 模块提供 API 接口，支持前端后端数据交互。</li>
+                </ul>
+            </div>
+            <div class="content-card">
+                <h3>3-1-4 前端技术架构</h3>
+                <p>前端系统采用“Niagara Web 组件 + 模块化页面” 的架构设计，通过 “呈现层 - 交互层 - 数据层” 的三层结构实现数据可视化、设备实时监控、远程控制、报警处理、历史数据查询、权限管理及AI 智教相关界面功能。</p>
+                <ul>
+                    <li><strong>呈现层</strong>：由Niagara Workbench 配置的 Web 组件（含 Station Web 界面、Dashboard 面板等）构成，负责后端数据可视化呈现。</li>
+                    <li><strong>交互层</strong>：依托Niagara 的 UIS 模块，捕获并响应用户操作，通过组件绑定机制关联前端操作与后端控制逻辑。</li>
+                    <li><strong>数据层</strong>：通过Niagara Web Service 接口连接后端 Jace 网关，利用 BQL（Niagara Query Language）查询获取设备数据、报警信息等核心内容，实现前后端同步。</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="implementation" class="features">
+        <div class="section-header">
+            <h2>方案实现</h2>
+            <p>详细的系统实现方案，确保功能落地</p>
+        </div>
+        <div class="content-section">
+            <div class="content-card">
+                <h3>4-1 物联网端实现</h3>
+                <p><strong>环境监测实现</strong>：温湿度传感器通过RS-485接入JACE网关，采用Modbus RTU协议，配置波特率9600、设备地址1，采集频率1分钟/次。烟雾传感器、火焰传感器通过IO-22U模块接入，采集频率1秒/次，确保安防响应及时性。</p>
+                <p><strong>智能控制逻辑实现</strong>：在Niagara Workbench中编写控制逻辑。照明控制方面，人体存在传感器检测到连续30分钟无人时自动关闭照明，同时支持时间表定时控制，可预设照明运行时段。空调控制方面，温度超过26℃时自动开启空调或风扇，低于20℃时自动关闭，并结合CO₂浓度联动通风。报警机制方面，烟雾或火焰浓度超过预设阈值时，触发蜂鸣器与LED闪烁，并通过Email Service自动发送预警邮件至管理员，邮件包含具体教室位置和风险等级。</p>
+                <p><strong>语音控制实现</strong>：集成ASRPRO离线语音识别模块，支持“打开灯光”“关闭灯光”“上课模式”“风扇加速”等指令。模块通过GPIO口输出控制信号，驱动继电器模块实现对灯光和风扇的开关控制，同时通过PWM信号精确操控舵机模拟窗户开闭。系统完全离线运行，响应延迟低于200毫秒，识别准确率达95%以上。</p>
+            </div>
+            <div class="content-card">
+                <h3>4-2 AI笔记终端实现</h3>
+                <p><strong>硬件组成</strong>：AI笔记终端以ESP32-S3为主控芯片，集成麦克风模块用于语音采集，物理按键用于控制录音启停，双屏显示模块分为历史区与实时区。</p>
+                <p><strong>工作流程实现</strong>：教师按下物理按键后，ESP32开始采集麦克风输入的语音数据，通过WiFi将音频流上传至云端服务器。云端调用大模型API（DeepSeek或讯飞）进行语音转文字处理，结合预设的课程PPT知识库，提炼核心考点。提炼结果返回ESP32后，实时区屏幕显示当前考点，历史区保留之前提炼的内容供学生回顾。课后，学生可一键将笔记同步至学习平台，系统根据课堂重点自动生成个性化巩固习题，一对一推送给学生。</p>
+                <p><strong>与Niagara联动实现</strong>：录音启动时，ESP32通过HTTP API通知Niagara平台，平台自动调暗灯光、关闭风扇，营造适宜的教学环境。录音结束后，平台恢复环境设置，实现教学与环境的协同。</p>
+            </div>
+            <div class="content-card">
+                <h3>4-3 后端实现</h3>
+                <p><strong>数据处理实现</strong>：Niagara框架的Data Filter模块对传感器上传的数据进行清洗，剔除异常值和噪声。Control Builder模块执行预设的控制逻辑，包括照明与空调的自动调控、报警阈值判断等。Alarm Manager模块管理所有报警事件，根据事件严重程度分级处理。</p>
+                <p><strong>数据存储实现</strong>：采用分级存储方案。JACE8000网关本地缓存实时数据，防止因网络中断导致数据丢失。重要数据（能耗数据、设备运行状态、报警记录）加密后上传至云端SQL Server数据库，用于长期能耗趋势分析和碳排放计算。</p>
+                <p><strong>安全机制实现</strong>：在Niagara的User Manager中创建admin、user、engineering三个级别的用户角色，为每个角色分配相应权限。admin拥有系统全部权限；user可查看数据和执行基本控制；engineering可进行参数配置和设备维护。数据传输采用TLS/SSL加密，在Web Service中启用HTTPS，配置SSL证书，确保API接口调用和数据库交互过程中的数据安全。</p>
+            </div>
+            <div class="content-card">
+                <h3>4-4 前端实现</h3>
+                <p><strong>技术架构</strong>：前端基于Niagara Web组件与模块化页面构建，采用“呈现层—交互层—数据层”三层结构。呈现层由Niagara Workbench配置的Web页面组件构成；交互层依托Niagara的UIS模块捕获用户操作；数据层通过Web Service接口与后端Jace网关建立连接，利用BQL查询获取设备数据。</p>
+                <p><strong>核心界面实现</strong>：数据可视化仪表盘通过ECharts图表库构建，能耗趋势以折线图展示，环境状态以仪表盘组件实时显示。实时监控界面基于楼层平面图标注设备位置，通过不同颜色图标区分运行状态（绿色正常、红色异常、黄色预警）。智能控制中心通过Toggle Button组件关联设备属性，支持手动开关和定时任务设置。报警中心实时展示报警列表，支持标记处理和派发维修任务。历史数据查询支持按时间范围、数据类型、区域范围组合筛选，结果可导出为Excel或PDF格式。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="testing" class="products">
+        <div class="section-header">
+            <h2>测试报告</h2>
+            <p>全面测试验证，确保系统稳定可靠</p>
+        </div>
+        <div class="content-section">
+            <div class="content-card">
+                <h3>一、硬件功能测试</h3>
+                <p><strong>温湿度传感器测试</strong>：将传感器数据与标准温湿度计对比，在温度-10℃至40℃、湿度20%至80%范围内进行多点测试。测试结果显示，温度误差在±0.5℃以内，湿度误差在±3%RH以内，符合设计要求的精度指标。</p>
+                <p><strong>人体存在传感器测试</strong>：安排测试人员在教室不同位置进出，记录传感器检测响应时间和无人状态触发断电的准确性。测试结果表明，传感器检测延迟小于1秒，30分钟无人状态可准确触发照明与空调断电，无漏报和误报情况。</p>
+                <p><strong>烟雾与火焰传感器测试</strong>：使用烟雾模拟器和火焰模拟器进行阈值触发测试。烟雾浓度超过预设阈值时，报警响应时间小于2秒；火焰传感器探测距离1米内可准确识别明火，响应时间小于1秒。</p>
+                <p><strong>语音识别模块测试</strong>：在安静环境和模拟课堂噪声环境下，分别对10条标准指令各测试50次。安静环境下识别率为97.5%，噪声环境下识别率为94.8%，平均响应延迟185毫秒，均达到设计指标。</p>
+            </div>
+            <div class="content-card">
+                <h3>二、联动逻辑测试</h3>
+                <p><strong>30分钟无人联动测试</strong>：测试人员离开教室后开始计时，30分钟后系统自动关闭照明与空调，门禁系统进入节能模式。测试人员返回时，系统在3秒内恢复照明与空调，测试通过。</p>
+                <p><strong>温度阈值联动测试</strong>：使用加热器将教室温度升至27℃，空调在30秒内自动启动；使用制冷设备将温度降至19℃，空调在30秒内自动关闭。测试通过。</p>
+                <p><strong>烟雾报警联动测试</strong>：烟雾浓度超过阈值时，蜂鸣器立即鸣响（85dB以上），LED报警灯闪烁，邮件在3秒内发送至指定邮箱，邮件内容包含教室位置、烟雾浓度值和触发时间。测试通过。</p>
+                <p><strong>AI与Niagara联动测试</strong>：按下录音按键后，灯光在1秒内调暗，风扇停止转动；录音结束后，环境在2秒内恢复原状。测试通过。</p>
+            </div>
+            <div class="content-card">
+                <h3>三、AI功能测试</h3>
+                <p><strong>语音采集与上传测试</strong>：连续录音10分钟，音频数据完整上传至云端，无丢包和卡顿。网络波动情况下，本地缓存机制保证数据不丢失。</p>
+                <p><strong>大模型考点提炼测试</strong>：选取5节不同学科的课堂录音（每节15分钟），调用大模型API进行考点提炼。平均响应时间为10-12秒，优于15秒的设计指标。提炼结果与教师标注的课堂重点对比，准确率达88%以上。</p>
+                <p><strong>双屏轮转显示测试</strong>：实时区屏幕每提炼一个新考点立即刷新，历史区依次保留之前考点。经10名学生试用，均表示该设计有效解决了听讲与记笔记的矛盾。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="prospect" class="features">
+        <div class="section-header">
+            <h2>应用前景</h2>
+            <p>广阔的市场空间，引领智慧校园建设</p>
+        </div>
+        <div class="content-section">
+            <div class="content-card">
+                <p>智慧校园市场正处于快速增长期。据行业报告，2025年中国智慧校园市场规模已突破千亿元，年增长率保持在15%以上。“双碳”目标与教育数字化转型的政策驱动，以及物联网、AI大模型技术的成熟，为智慧教室系统提供了广阔的发展空间。</p>
+                <p>本作品以Niagara多协议集成能力实现新旧设备无缝融合，以AI教学辅助功能填补课堂笔记辅助空白，以适中成本覆盖广大中小院校市场，具备显著的差异化竞争优势。同时积极响应国家“双碳”战略，通过30分钟无人断电、温度阈值触发、太阳能优先供电等精准节能策略，预计降低教室能耗25%-30%，助力校园低碳转型。</p>
+                <p>AI教学辅助功能独创双屏轮转机制，有效解决学生“听讲”与“记笔记”难以兼顾的痛点，提升学习效率与课堂体验。系统开放兼容特性可盘活校园既有设备资产，避免重复投资造成的资源浪费。此外，项目成果可为智慧校园建设提供可复制的技术范式与实践经验，推动教育信息化向智能化、低碳化方向发展。</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="about-content">
+            <h2>关于我们</h2>
+            <p>我们致力于通过创新科技改变教育环境，为智慧校园建设提供全新解决方案。以Niagara框架为核心，结合AI技术，我们打造了这套绿碳智慧教室管理系统，旨在实现低碳节能、智能管控与AI辅助教学的完美融合。我们相信，科技的力量能够创造更美好的教育未来。</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>© 2024 AI赋能Niagara框架的绿碳智慧教室管理系统. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            this.classList.toggle('active');
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.querySelector('.nav-toggle').classList.remove('active');
+                document.querySelector('.nav-menu').classList.remove('active');
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.content-card, .about-content').forEach(el => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
